@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Beranda - WebKu</title>
+    <title>Beranda - WebsiteKu</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <nav>
-            <div class="logo">Web<span>Ku</span></div>
+            <div class="logo">Website<span>Ku</span></div>
             <ul>
                 <li><a href="index.php" class="active">Beranda</a></li>
                 <li><a href="layanan.php">Layanan</a></li>
@@ -19,7 +19,7 @@
     </header>
 
     <section class="hero">
-        <h1>Selamat Datang di <span>WebKu</span></h1>
+        <h1>Selamat Datang di <span>WebsiteKu</span></h1>
         <p>Solusi digital untuk bisnis Anda. Modern, cepat, dan mudah digunakan.</p>
         <a href="kontak.php" class="btn">Hubungi Kami</a>
     </section>
